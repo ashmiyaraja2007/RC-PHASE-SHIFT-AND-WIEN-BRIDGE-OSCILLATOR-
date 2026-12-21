@@ -27,9 +27,13 @@ The frequency of oscillation is given by fo = 1/2πRC
 ## WIEN BRIDGE
 
 <img width="570" height="480" alt="image" src="https://github.com/user-attachments/assets/4a8aa73e-4d61-4c11-b62f-b503a95bca39" />
+<img width="1599" height="1009" alt="image" src="https://github.com/user-attachments/assets/42c6a4b9-53ba-42bb-b867-dce5fab83020" />
+
 
 ## RC PHASE SHIFT
 <img width="931" height="467" alt="image" src="https://github.com/user-attachments/assets/2e4612c3-0558-41a9-98b8-eee02391e262" />
+<img width="1152" height="1369" alt="image" src="https://github.com/user-attachments/assets/28828b23-b24e-4d61-9962-0488f1fb7105" />
+
 
 ## MODEL GRAPH:
 ## WEIN BRIDGE
@@ -43,21 +47,13 @@ The frequency of oscillation is given by fo = 1/2πRC
 
 | S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
 |------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
+| 1    |        2.24V      |       0.25ms     |   1.46kHz      |
 
 ## RC PHASE SHIFT
 
 | S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
 |------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
+| 1    |       6.84V       |        5ms       |      50Hz      |
 
 ## DESIGN:
 ## RC PHASE SHIFT OSCILLATOR
@@ -88,11 +84,11 @@ PROCEDURE:
 2.	Observe the output waveforms using a DSO.For obtaining sine wave adjust Rf.
 3.	Measure the output wave frequency and amplitude
 
-## OUTPUT
-PASTE UR GRAPH 
+## PRACTICAL GRAPH
+<img width="1537" height="1600" alt="image" src="https://github.com/user-attachments/assets/72d673d1-95fc-4f5a-9d5c-ff2bd452b9b0" />
+
+**SIMULATED OUTPUT**
+<img width="1911" height="878" alt="Screenshot 2026-11-03 192544" src="https://github.com/user-attachments/assets/f3fd7be4-f610-428e-be62-3b27ac65cd17" />
 
 ## RESULT
 Thus the RC Phase Shift and Wien Bridge oscillators are designed and tested using op-amp IC 741.
-
-
-
